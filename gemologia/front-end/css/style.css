@@ -100,6 +100,27 @@ header {
     z-index: 1000;
 }
 
+/* Botão do menu hambúrguer para telas menores */
+.menu-hamburguer {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--cor-texto);
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Menu aberto */
+#menu.ativo {
+    display: block;
+}
+
+#menu.ativo ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
 /* LOGO */
 .logo{
     display: flex;
@@ -1163,23 +1184,37 @@ form {
     resize: vertical;
 }
 
-.sobre-botao {
-    align-self: center;
+.sobre-contato .form-botoes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
     margin-top: 20px;
-    padding: 13px 35px;
-    border: none;
-    border-radius: 10px;
-    background-color: var(--cor-primaria);
-    color: var(--cor-texto);
-    font-family: var(--fonte-principal);
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
 }
 
-.sobre-botao:hover {
+.sobre-contato .form-botoes input[type="submit"], .sobre-contato .form-botoes input[type="reset"] {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    color: var(--cor-texto);
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sobre-contato .form-botoes input[type="submit"] {
     background-color: var(--cor-secundaria);
+}
+
+.sobre-contato .form-botoes input[type="submit"]:hover {
+    background-color: var(--cor-destaque);
+}
+
+.sobre-contato .form-botoes input[type="reset"] {
+    background-color: var(--cor-apoio);
+}
+
+.sobre-contato .form-botoes input[type="reset"]:hover {
+    background-color: var(--cor-primaria);
 }
 
 .form-botoes {
@@ -1339,4 +1374,22 @@ img { max-width: 100%; height: auto; }
     .catalogo1, .catalogo2, .catalogo3, .catalogo4, .catalogo5 { grid-template-columns: 1fr; gap: 14px; }
     .pedra-card { padding: 14px; }
     .intro-brasil, .linha-tempo, .estados-produtores, .pagina-identificacao .introducao-identificacao, .pagina-identificacao .propriedade-identificacao { padding: 16px; }
+}
+
+@media (max-width: 900px) {
+    /* Media do menu hambúrguer */
+    .menu-hamburguer {
+        display: block;
+    }
+    .logoBarra nav:not(.ativo) {
+        display: none;
+    }
+    .logoBarra nav.ativo {
+        display: block;
+        width: 100%;
+    }
+    .logoBarra nav.ativo ul {
+        flex-direction: column;
+        align-items: center;
+    }
 }
