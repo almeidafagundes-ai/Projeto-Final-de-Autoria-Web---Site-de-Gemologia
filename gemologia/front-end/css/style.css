@@ -1181,6 +1181,13 @@ form {
 .sobre-botao:hover {
     background-color: var(--cor-secundaria);
 }
+
+.form-botoes {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
 /* RODAPÉ */
 
  footer {
