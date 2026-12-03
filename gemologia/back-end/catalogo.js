@@ -26,7 +26,7 @@ const vermelha = document.querySelector('.categoria-vermelha');
 const violeta = document.querySelector('.categoria-violeta');
 const branca = document.querySelector('.categoria-branca');
 
-botao1.addEventListener('click', function() {
+botao1.addEventListener('click', function () {
     azul.style.display = 'block';
     verde.style.display = 'block';
     vermelha.style.display = 'block';
@@ -34,7 +34,7 @@ botao1.addEventListener('click', function() {
     branca.style.display = 'block';
 });
 
-botao2.addEventListener('click', function() {
+botao2.addEventListener('click', function () {
     azul.style.display = 'block';
     verde.style.display = 'none';
     vermelha.style.display = 'none';
@@ -42,7 +42,7 @@ botao2.addEventListener('click', function() {
     branca.style.display = 'none';
 });
 
-botao3.addEventListener('click', function() {
+botao3.addEventListener('click', function () {
     azul.style.display = 'none';
     verde.style.display = 'block';
     vermelha.style.display = 'none';
@@ -50,7 +50,7 @@ botao3.addEventListener('click', function() {
     branca.style.display = 'none';
 });
 
-botao4.addEventListener('click', function() {
+botao4.addEventListener('click', function () {
     azul.style.display = 'none';
     verde.style.display = 'none';
     vermelha.style.display = 'block';
@@ -58,7 +58,7 @@ botao4.addEventListener('click', function() {
     branca.style.display = 'none';
 });
 
-botao5.addEventListener('click', function() {
+botao5.addEventListener('click', function () {
     azul.style.display = 'none';
     verde.style.display = 'none';
     vermelha.style.display = 'none';
@@ -66,7 +66,7 @@ botao5.addEventListener('click', function() {
     branca.style.display = 'none';
 });
 
-botao6.addEventListener('click', function() {
+botao6.addEventListener('click', function () {
     azul.style.display = 'none';
     verde.style.display = 'none';
     vermelha.style.display = 'none';
@@ -76,6 +76,7 @@ botao6.addEventListener('click', function() {
 
 //Interação tipo 2: Quando clica em um tipo de botão de filtro, aparece só uma categoria.
 
+console.log('Sucesso')
 
 
 
