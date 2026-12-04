@@ -1227,6 +1227,30 @@ form {
     gap: 20px;
 }
 
+.sobre-campo:hover {
+    border-color: var(--cor-secundaria);
+}
+
+.sobre-campo:invalid {
+    border-color: var(--cor-destaque);
+}
+
+.campo-invalido {
+    border: 2px solid var(--cor-destaque);
+}
+
+.mensagem-erro {
+    color: var(--cor-destaque);
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.mensagem-sucesso {
+    color: var(--cor-apoio);
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px;
+}
 /* RODAPÉ */
 
  footer {
