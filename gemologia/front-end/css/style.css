@@ -1214,7 +1214,7 @@ form {
 }
 
 .sobre-contato .form-botoes input[type="reset"] {
-    background-color: var(--cor-apoio);
+    background-color: var(--cor-secundaria);
 }
 
 .sobre-contato .form-botoes input[type="reset"]:hover {
