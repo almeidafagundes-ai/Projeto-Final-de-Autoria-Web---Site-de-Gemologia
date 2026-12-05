@@ -1208,14 +1208,17 @@ form {
 
 .sobre-contato .form-botoes input[type="submit"] {
     background-color: var(--cor-secundaria);
+    transition: 0.3s background-color ease;
 }
 
 .sobre-contato .form-botoes input[type="submit"]:hover {
     background-color: var(--cor-destaque);
+    transition: 0.3s background-color;
 }
 
 .sobre-contato .form-botoes input[type="reset"] {
     background-color: var(--cor-secundaria);
+    transition: 0.3s background-color ease;
 }
 
 .sobre-contato .form-botoes input[type="reset"]:hover {
@@ -1251,6 +1254,23 @@ form {
     font-size: 16px;
     font-weight: bold;
     margin-top: 15px;
+}
+
+.sobre-form fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border: 1px solid var(--cor-terciaria);
+    border-radius: 12px;
+    padding: 18px;
+    margin: 0;
+}
+
+.sobre-form legend {
+    color: var(--cor-primaria);
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0 8px;
 }
 /* RODAPÉ */
 
